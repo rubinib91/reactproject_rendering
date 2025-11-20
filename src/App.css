@@ -1,0 +1,288 @@
+/* ===== NAVBAR BASE ===== */
+.navbar {
+  width: 95%;
+  padding: 15px 40px;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid gold;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: gold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+}
+
+/* ===== LINKS ===== */
+.links {
+  display: flex;
+  gap: 35px;
+}
+
+.links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+
+/* Hover color + underline */
+.links a:hover {
+  color: gold;
+}
+
+.links a::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background: gold;
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  transition: 0.4s;
+  border-radius: 10px;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+/* ===== MEDIUM SCREENS ===== */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 15px 25px;
+  }
+
+  .links a {
+    font-size: 17px;
+  }
+
+  .links {
+    gap: 25px;
+  }
+}
+
+/* ===== SMALL SCREENS (MOBILE) ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 20px;
+    gap: 10px;
+  }
+
+  /* Stack links vertically */
+  .links {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .links a {
+    font-size: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
+
+/* ===== VERY SMALL SCREENS ===== */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .links a {
+    font-size: 16px;
+  }
+}
+.banner {
+  width: 100%;
+  height: 1000px;  
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+  display: block;
+}
+
+/* ===== CREW SECTION ===== */
+.crew-section {
+  width: 80%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.crew-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: gold;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+  margin-bottom: 30px;
+}
+
+/* ===== GRID ===== */
+.crew-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* ===== CARD ===== */
+.crew-card {
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid gold;
+  transition: 0.3s ease;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.2);
+}
+
+.crew-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 15px gold;
+}
+
+.crew-card h3 {
+  font-size: 20px;
+  color: gold;
+  margin-bottom: 8px;
+}
+
+.crew-card p {
+  font-size: 17px;
+  color: #eee;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .crew-title {
+    font-size: 28px;
+  }
+
+  .crew-card {
+    padding: 20px;
+  }
+}
+.ticket-container {
+  width: 100%;
+  padding: 40px 20px;
+  background: #f9f9f9;
+}
+
+.ticket-heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.ticket-section {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.ticket-section p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.ticket-section ul {
+  margin: 15px 0 25px 20px;
+}
+
+.ticket-section ul li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.ticket-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 30px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ticket-btn:hover {
+  background: #0056b3;
+}
+.about-container {
+  width: 100%;
+  padding: 50px 20px;
+  background: #ffffff;
+}
+
+.about-heading {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fafafa;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-content p {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.about-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.about-content ul li {
+  background: #f0f5ff;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-left: 5px solid #0056b3;
+  border-radius: 6px;
+  font-size: 17px;
+  color: #333;
+  font-weight: 500;
+}
